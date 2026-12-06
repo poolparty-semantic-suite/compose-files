@@ -32,8 +32,8 @@ Older major version changelogs are archived in [`archive/CHANGELOG_v1.md`](archi
 - Deprecated Spring Boot 2 Keycloak URI overrides (`spring.security.oauth2.*`) - **Removed** from `semantic-workbench` in `addons.yaml`.
 
 ### Infrastructure & Security Upgrades
-- **PoolParty**: `10.3.3` -> `10.4.0`.
-- **PoolParty Keycloak**: `2.6.2` -> `2.7.0`.
-- **ADF**: `1.9.0` -> `1.10.0`.
-- **Semantic Workbench**: `2.5.0` -> `2.6.0`.
-- **GraphViews**: `1.0.1` -> `1.2.0`.
+- **PoolParty**: `10.3.4` -> `10.4.0`.
+- **PoolParty Keycloak**: `2.6.3` -> `2.7.0`.
+- **ADF**: `1.9.1` -> `1.10.0`.
+- **Semantic Workbench**: `2.5.1` -> `2.6.0`.
+- **GraphViews**: `1.0.2` -> `1.2.0`.
