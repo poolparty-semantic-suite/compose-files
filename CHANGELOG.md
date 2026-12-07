@@ -36,4 +36,5 @@ Older major version changelogs are archived in [`archive/CHANGELOG_v1.md`](archi
 - **PoolParty Keycloak**: `2.6.3` -> `2.7.0`.
 - **ADF**: `1.9.1` -> `1.10.0`.
 - **Semantic Workbench**: `2.5.1` -> `2.6.0`.
-- **GraphViews**: `1.0.2` -> `1.2.0`.
+- **GraphViews**: `1.0.2` -> `1.1.0`.
+- **PoolParty Elasticsearch**: `9.5.7` -> `9.5.7-1`.
