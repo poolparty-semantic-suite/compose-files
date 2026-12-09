@@ -97,7 +97,7 @@ services:
       - "${SERVER_NAME}:host-gateway"
 
   poolparty:
-    image: maven.ontotext.com/gwp/poolparty:10.4.0-RC2
+    image: maven.ontotext.com/gwp/poolparty:10.4.0-RC3
     environment:
       USE_SYSTEM_CA_CERTS: yes
       POOLPARTY_CORS_ALLOWEDORIGINS:
