@@ -1,6 +1,6 @@
 services:
   adf:
-    image: maven.ontotext.com/gwp/adf:1.10.0-RC1-amd64
+    image: maven.ontotext.com/gwp/adf:1.10.0-RC2-amd64
     restart: unless-stopped
     environment:
       KEYCLOAK_PUBLIC_URL: "${POOLPARTY_KEYCLOAK_PUBLIC_AUTHURL}"
@@ -17,7 +17,7 @@ services:
       - adf_data:/var/lib/adf
 
   semantic-workbench:
-    image: maven.ontotext.com/gwp/semantic-workbench:2.6.0-RC1-amd64
+    image: maven.ontotext.com/gwp/semantic-workbench:2.6.0-RC2-amd64
     restart: unless-stopped
     environment:
       KEYCLOAK_PUBLIC_URL: "${POOLPARTY_KEYCLOAK_PUBLIC_AUTHURL}"
