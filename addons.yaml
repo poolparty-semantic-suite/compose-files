@@ -25,6 +25,8 @@ services:
       # Deprecated: maps to internal URL. Kept for older images and custom overrides.
       KEYCLOAK_URL: "${POOLPARTY_KEYCLOAK_INTERNAL_AUTHURL}"
       KEYCLOAK_REALM: "${POOLPARTY_KEYCLOAK_LOGIN_REALM}"
+      spring.security.oauth2.client.provider.keycloak.authorization-uri: ${SERVER_URL}/auth/realms/${POOLPARTY_KEYCLOAK_LOGIN_REALM}/protocol/openid-connect/auth
+      spring.security.oauth2.resourceserver.jwt.issuer-uri: ${SERVER_URL}/auth/realms/${POOLPARTY_KEYCLOAK_LOGIN_REALM}
       POOLPARTY_URL: "${SERVER_URL}"
       WORKBENCH_OAUTH2_CLIENT_SECRET: "${SEMANTIC_WORKBENCH_KEYCLOAK_LOGIN_CLIENTSECRET}"
       POOLPARTY_LICENSE_PATH: "/usr/share/semantic-workbench"
