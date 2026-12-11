@@ -59,7 +59,7 @@ services:
       - --import-realm
 
   elasticsearch:
-    image: maven.ontotext.com/gwp/poolparty-elasticsearch:9.5.7-1-RC1-amd64
+    image: maven.ontotext.com/gwp/poolparty-elasticsearch:9.6.0-RC1-amd64
     environment:
       discovery.type:
       xpack.security.enabled:
