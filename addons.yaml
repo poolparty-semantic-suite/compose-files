@@ -15,6 +15,9 @@ services:
       - "${SERVER_NAME}:host-gateway"
     volumes:
       - adf_data:/var/lib/adf
+    depends_on:
+      keycloak:
+        condition: service_healthy
 
   semantic-workbench:
     image: maven.ontotext.com/gwp/semantic-workbench:2.6.0-RC2-amd64
@@ -37,6 +40,9 @@ services:
     volumes:
       - "${POOLPARTY_LICENSE}:/usr/share/semantic-workbench/poolparty.key"
       - semantic-workbench_data:/var/lib/semantic-workbench
+    depends_on:
+      keycloak:
+        condition: service_healthy
 
   graphviews:
     image: maven.ontotext.com/gwp/graphviews:1.1.0-RC1-amd64
@@ -51,6 +57,9 @@ services:
       GRAPHVIEWS_OAUTH2_CLIENT_SECRET: "${GRAPHVIEWS_KEYCLOAK_LOGIN_CLIENTSECRET}"
     extra_hosts:
       - "${SERVER_NAME}:host-gateway"
+    depends_on:
+      keycloak:
+        condition: service_healthy
 
   mirror-app:
     image: ontotext/mirror-app:2.7.0
