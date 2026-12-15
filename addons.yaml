@@ -1,6 +1,6 @@
 services:
   adf:
-    image: maven.ontotext.com/gwp/adf:1.10.0-RC3-amd64
+    image: ontotext/adf:1.10.0
     restart: unless-stopped
     environment:
       KEYCLOAK_PUBLIC_URL: "${POOLPARTY_KEYCLOAK_PUBLIC_AUTHURL}"
@@ -20,7 +20,7 @@ services:
         condition: service_healthy
 
   semantic-workbench:
-    image: maven.ontotext.com/gwp/semantic-workbench:2.6.0-RC3-amd64
+    image: ontotext/semantic-workbench:2.6.0
     restart: unless-stopped
     environment:
       KEYCLOAK_PUBLIC_URL: "${POOLPARTY_KEYCLOAK_PUBLIC_AUTHURL}"
@@ -45,7 +45,7 @@ services:
         condition: service_healthy
 
   graphviews:
-    image: maven.ontotext.com/gwp/graphviews:1.1.0-RC2-amd64
+    image: ontotext/graphviews:1.1.0
     restart: unless-stopped
     environment:
       PP_URL: "${SERVER_URL}"

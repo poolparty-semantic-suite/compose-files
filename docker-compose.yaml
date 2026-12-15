@@ -16,7 +16,7 @@ services:
       - poolparty
 
   keycloak:
-    image: maven.ontotext.com/gwp/poolparty-keycloak:2.7.0-RC2-amd64
+    image: ontotext/poolparty-keycloak:2.7.0
     environment:
       KC_PROXY_HEADERS:
       KC_HTTP_ENABLED:
@@ -59,7 +59,7 @@ services:
       - --import-realm
 
   elasticsearch:
-    image: maven.ontotext.com/gwp/poolparty-elasticsearch:9.6.0-RC1-amd64
+    image: ontotext/poolparty-elasticsearch:9.6.0
     environment:
       discovery.type:
       xpack.security.enabled:
@@ -97,7 +97,7 @@ services:
       - "${SERVER_NAME}:host-gateway"
 
   poolparty:
-    image: maven.ontotext.com/gwp/poolparty:10.4.0-RC4
+    image: ontotext/poolparty:10.4.0
     environment:
       USE_SYSTEM_CA_CERTS: yes
       POOLPARTY_CORS_ALLOWEDORIGINS:
