@@ -20,7 +20,7 @@ services:
         condition: service_healthy
 
   semantic-workbench:
-    image: ontotext/semantic-workbench:2.6.0
+    image: ontotext/semantic-workbench:2.6.1
     restart: unless-stopped
     environment:
       KEYCLOAK_PUBLIC_URL: "${POOLPARTY_KEYCLOAK_PUBLIC_AUTHURL}"
@@ -62,7 +62,7 @@ services:
         condition: service_healthy
 
   mirror-app:
-    image: ontotext/mirror-app:2.7.0
+    image: ontotext/mirror-app:2.7.1
     restart: unless-stopped
     ports:
       - "8008:8008"
