@@ -5,6 +5,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Older major version changelogs are archived in [`archive/CHANGELOG_v1.md`](archive/CHANGELOG_v1.md).
 
+## [2.2.0]
+
+### Added
+- Proxy configuration: RFC 7239 `Forwarded` header (`for`, `host`, `proto`) sent to all proxied services.
+
+### Changed
+- Proxy configuration: Forwarding headers (`Host`, `X-Real-IP`, `Forwarded`, `X-Forwarded-For`, `X-Forwarded-Host`, `X-Forwarded-Proto`, `X-Forwarded-Port`) are now set once at `server` level in `files/nginx/proxy.conf`, `proxy_ssl.conf` and `uv-proxy.conf` instead of per `location` block. The per-location `proxy_set_header` blocks were removed from all files in `files/nginx/includes/` and `files/nginx/addons/`. Existing addon setups need to be manually edited to remove the per-location headers.
+- Proxy configuration: nginx is now assumed to be the edge proxy. Client-supplied forwarding headers are discarded; `X-Forwarded-For` is set to `$remote_addr` rather than appended to (`$proxy_add_x_forwarded_for`).
+
 ## [2.0.0]
 
 ### Added
