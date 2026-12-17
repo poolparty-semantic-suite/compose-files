@@ -248,6 +248,10 @@ You can use `docker compose logs -f [SERVICE]`, to follow the log as it's update
 
 [Upgrading PoolParty 9.7 to 10](https://help.graphwise.ai/pp10.0/en/graphwise-documentation/how-to-install---manage-graphwise-components/installation---migration/poolparty-2025-r2--9-7--to-poolparty-10-migration-guide.html)
 
+## Nginx configuration migration
+
+With the compose-files version `2.2.0`, the reverse proxy header configuration has been adjusted. Headers are now set in one central place per root configuration file (`proxy.conf`,`proxy_ssl.conf`,`uv-proxy.conf`). For already active addons the configuration has to be manually updated. To do this, just repeat the initial proxy setup for addons, by copying the nginx configuration files from `files/nginx/addons` to `files/nginx/includes/extra_includes`, and replacing the old files.
+
 ## Keycloak Automated Migrations & Troubleshooting
 
 Starting with Keycloak image `2.6.0`, schema and realm upgrades are executed automatically on container startup via an internal migration orchestrator. Keycloak `2.7.0` automatically provisions dedicated addon clients (`adf`, `semantic-workbench`, `graphviews`), audience scopes, and default user groups.
